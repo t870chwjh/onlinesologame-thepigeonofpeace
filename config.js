@@ -14,7 +14,7 @@
     APP_VERSION: '1.0.0',
     GAME_TITLE: '和平鴿',
     GAME_SUBTITLE: 'PEACE PIGEON — 勢守市特別搜查檔案 2051',
-    DEFAULT_GAS_URL: 'https://script.google.com/macros/u/1/s/AKfycbyqdWmnx5FPCRKWIKlDwYkDBqRT_xs51GASOQtKfWO-juObAZFNxwOjZN5v_VOf6wM/exec', // Paste https://script.google.com/macros/s/XXXX/exec here
+    DEFAULT_GAS_URL: 'https://script.google.com/macros/u/1/s/AKfycbwn_JUfaoXHWRc_vdY-eVtMFxlJF-M69VJy0hv_72nFy4VZGw5Wb3eL8EO7EcdrZP2J/exec', // Paste https://script.google.com/macros/s/XXXX/exec here
     STORAGE_PREFIX: 'pp2051_',
     REQUEST_TIMEOUT_MS: 12000,
     ACHIEVEMENTS: [
